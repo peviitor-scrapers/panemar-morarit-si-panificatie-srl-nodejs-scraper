@@ -193,6 +193,10 @@ export async function deleteJobByUrl(url) {
  * Upserts (adds or updates) jobs via the peviitor API
  */
 export async function upsertJobs(jobs) {
+  if (!Array.isArray(jobs) || jobs.length === 0) {
+    console.log("No jobs to upsert - skipping upload.");
+    return;
+  }
   const url = `${API_BASE_URL}/scraper/jobs/upload/`;
 
   const res = await fetch(url, {
