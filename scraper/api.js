@@ -114,6 +114,10 @@ export async function querySOLR(cif) {
 
   if (!res.ok) {
     const text = await res.text();
+    // the API answers 404 {"error": "No jobs for CIF ..."} for a company that has no jobs yet
+    if (res.status === 404 && /no jobs/i.test(text)) {
+      return { numFound: 0, docs: [] };
+    }
     if (res.status === 400 && /8 digits/.test(text)) {
       console.warn(`⚠️ peviitor jobs query API requires an 8-digit CIF — cannot list existing jobs for CIF ${cif} (${text.trim()}). Stale-job cleanup is skipped this run.`);
       return { numFound: 0, docs: [] };
