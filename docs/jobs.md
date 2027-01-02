@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. TÂRNAVELOR, NR.28 |
 | Website | [https://panemar.ro](https://panemar.ro) |
 | Careers | [https://panemar.ro/angajari/](https://panemar.ro/angajari/) |
-| Last Scraped | 2027-01-01 |
+| Last Scraped | 2027-01-02 |
 
 ## Current Job Listings (4)
 
-_Generated: 2027-01-01T14:47:52.657Z_
+_Generated: 2027-01-02T13:20:05.375Z_
 
 ### Brutar
 
